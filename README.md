@@ -37,7 +37,7 @@ All commands are run from the root of the project, from a terminal:
 npm install netlify-cli@latest -g
 ```
 
-3. Link your local repository to the deployed Netlify site. This will ensure you're using the same runtime version for both local development and your deployed site.
+3. Link your local repository to the deployed Netlify site. This will ensure you're using the same runtime version for both local development and your deployed site.gerenciar topicos
 
 ```
 netlify.com.br link
