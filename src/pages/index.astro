@@ -1,21 +1,55 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import ContextAlert from '../components/ContextAlert.astro';
-import Markdown from '../components/Markdown.astro';
-
-const explainer = `
-An Astro website can go way beyond static pages - on the right platform.
-
-Netlify supports not only [Streaming SSR](https://docs.astro.build/en/guides/server-side-rendering/#html-streaming) and fast [Edge Middleware](https://docs.astro.build/en/guides/middleware/), but also [on-demand revalidation](https://www.netlify.com/blog/cache-tags-and-purge-api-on-netlify/) and [stale-while-revalidate](https://www.netlify.com/blog/swr-and-fine-grained-cache-control/). 
-Any page or data can be rebuilt only when needed, without site visitors ever getting a performance hit.
-`;
 ---
 
-<Layout title="Welcome to Astro.">
-    <ContextAlert class="mb-8" />
-    <h1 class="mb-10">Netlify Platform Starter for Astro</h1>
-    <Markdown content={explainer} class="mb-10 text-lg" />
-    <p>
-        <a href="https://docs.netlify.com/frameworks/astro/" class="btn btn-lg sm:min-w-64">Read the Docs</a>
-    </p>
+<Layout title="A arte nobre da carne bovina">
+    <section class="mb-10">
+        <p class="mb-3 text-sm font-semibold uppercase tracking-widest text-primary">Carne bovina</p>
+        <h1 class="mb-5 max-w-3xl">A arte nobre da carne bovina</h1>
+        <p class="max-w-2xl text-lg leading-relaxed text-white/80">
+            Aprenda os cuidados essenciais para valorizar o sabor, a textura e o ponto perfeito de cada corte.
+        </p>
+    </section>
+
+    <section class="grid gap-6 lg:grid-cols-[minmax(0,1fr)_22rem]">
+        <article class="rounded-lg bg-gray-950/35 p-6 sm:p-8">
+            <h2 class="mb-6">Como fazer</h2>
+            <ol class="grid gap-5 sm:grid-cols-2">
+                <li class="rounded-lg border border-white/10 p-5">
+                    <span class="mb-3 block text-2xl font-bold text-primary">01</span>
+                    <h3 class="mb-2 font-bold">Escolha o corte</h3>
+                    <p class="text-white/70">Prefira cortes com boa marmorização e cores uniformes. Tire a carne da geladeira cerca de 30 minutos antes do preparo.</p>
+                </li>
+                <li class="rounded-lg border border-white/10 p-5">
+                    <span class="mb-3 block text-2xl font-bold text-primary">02</span>
+                    <h3 class="mb-2 font-bold">Tempere na hora</h3>
+                    <p class="text-white/70">Seque a superfície com papel-toalha e tempere com sal e pimenta pouco antes de levar à chapa ou grelha.</p>
+                </li>
+                <li class="rounded-lg border border-white/10 p-5">
+                    <span class="mb-3 block text-2xl font-bold text-primary">03</span>
+                    <h3 class="mb-2 font-bold">Sele a carne</h3>
+                    <p class="text-white/70">Use uma chapa ou frigideira bem quente e vire apenas quando a superfície estiver dourada.</p>
+                </li>
+                <li class="rounded-lg border border-white/10 p-5">
+                    <span class="mb-3 block text-2xl font-bold text-primary">04</span>
+                    <h3 class="mb-2 font-bold">Descanse antes de cortar</h3>
+                    <p class="text-white/70">Após atingir o ponto desejado, reserve por alguns minutos. Corte contra as fibras para manter a carne macia.</p>
+                </li>
+            </ol>
+        </article>
+
+        <aside class="rounded-lg bg-primary p-6 text-primary-content sm:p-8">
+            <p class="mb-2 text-sm font-bold uppercase tracking-widest">Vídeo completo</p>
+            <h2 class="mb-4">Veja a técnica</h2>
+            <p class="mb-6 leading-relaxed">Assista ao vídeo no Facebook e acompanhe a preparação da carne passo a passo.</p>
+            <a
+                href="https://www.facebook.com/share/r/19v9dcr6UV/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-lg w-full border border-primary-content/20"
+            >
+                Assistir no Facebook
+            </a>
+        </aside>
+    </section>
 </Layout>
